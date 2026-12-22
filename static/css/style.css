@@ -1,0 +1,158 @@
+@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@700&family=Outfit:wght@400;700&display=swap');
+
+body {
+    font-family: 'Outfit', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #2c2c54;
+    color: #f0f0f0;
+    background-image: 
+        linear-gradient(45deg, rgba(255, 165, 0, 0.1) 25%, transparent 25%),
+        linear-gradient(-45deg, rgba(255, 165, 0, 0.1) 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, rgba(255, 165, 0, 0.1) 75%),
+        linear-gradient(-45deg, transparent 75%, rgba(255, 165, 0, 0.1) 75%);
+    background-size: 30px 30px;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+    background-color: rgba(44, 44, 84, 0.8);
+    border-radius: 15px;
+    box-shadow: 0 0 30px rgba(255, 165, 0, 0.2);
+}
+
+h1 {
+    font-family: 'Chakra Petch', sans-serif;
+    text-align: center;
+    color: #ffa500;
+    text-shadow: 2px 2px #ff6b6b, 4px 4px #4ecdc4;
+    font-size: 2.8em;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+
+.upload-container {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.drop-area {
+    width: 48%;
+    height: 250px; /* Increased from 200px to 250px */
+    border: 3px solid #4ecdc4;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background-color: rgba(78, 205, 196, 0.1);
+    box-shadow: 0 0 15px rgba(78, 205, 196, 0.3);
+}
+
+.drop-area:hover, .drop-area.dragover {
+    background-color: rgba(78, 205, 196, 0.2);
+    box-shadow: 0 0 20px rgba(78, 205, 196, 0.5);
+}
+
+.drop-area p {
+    text-align: center;
+    color: #f0f0f0;
+    font-size: 1.2em;
+    font-weight: bold;
+    text-shadow: 1px 1px rgba(255, 107, 107, 0.7);
+}
+
+.drop-area input[type="file"] {
+    display: none;
+}
+
+.preview-image {
+    max-width: 100%;
+    max-height: 230px; /* Adjusted to fit within the taller drop area */
+    object-fit: contain;
+    border-radius: 5px;
+}
+
+.neon-btn {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    background-color: #ff6b6b;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    font-size: 1.4em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-shadow: 1px 1px #4ecdc4;
+    box-shadow: 0 0 15px rgba(255, 107, 107, 0.5);
+    font-family: 'Chakra Petch', sans-serif;
+    text-transform: uppercase;
+}
+
+.neon-btn:hover {
+    background-color: #ffa500;
+    box-shadow: 0 0 20px rgba(255, 165, 0, 0.7);
+    text-shadow: 1px 1px #ff6b6b;
+}
+
+.neon-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.result {
+    margin-top: 20px;
+    background-color: rgba(78, 205, 196, 0.1);
+    border-radius: 10px;
+    padding: 20px;
+    border: 2px solid #4ecdc4;
+    box-shadow: 0 0 15px rgba(78, 205, 196, 0.3);
+}
+
+.result img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin-top: 10px;
+    border: 2px solid #ff6b6b;
+}
+
+.result h2 {
+    color: #ffa500;
+    text-shadow: 1px 1px #ff6b6b;
+    font-family: 'Chakra Petch', sans-serif;
+    text-transform: uppercase;
+}
+
+.result p {
+    margin-bottom: 10px;
+    color: #f0f0f0;
+    text-shadow: 0.5px 0.5px #4ecdc4;
+}
+
+.result a {
+    color: #ffa500;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.result a:hover {
+    color: #ff6b6b;
+    text-shadow: 0 0 5px rgba(255, 107, 107, 0.7);
+}
+
+.result .similarity {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #ffa500;
+    text-shadow: 1px 1px #ff6b6b;
+}
